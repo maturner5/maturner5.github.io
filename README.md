@@ -4,13 +4,13 @@
 </div>
 <br>
 <div align="center">
-  <h2>Executive Summary</h2>
+  <h2 style="color: #82BA9A;">Executive Summary</h2>
   <p> My current career focus is Electrical Engineering, a field that O*NET defines by core competencies in circuit design, systems analysis, electrical testing, complex problem-solving, and software tools such as C++, MATLAB, and CAD, supported by a bachelor’s degree and credentials like the Fundamentals of Engineering (FE) exam and Professional Engineer (PE) license.<sup>1</sup> My community college coursework and hands on projects directly build this foundation. EGR 121: Foundations of Engineering developed my teamwork, iterative prototyping, and constraint-driven design skills, while EGR 125: Introduction to Programming for Engineers strengthened my C++ algorithmic logic and software verification abilities, which are skills essential for designing and testing reliable electrical systems. My electrical engineering trajectory aligns directly with mission-critical workforce priorities outlined by NASA Force, which recruit technical talent to advance lunar surface systems, avionics, flight software, autonomous rovers, and propulsion technologies for Artemis and commercial spaceflight.<sup>2</sup> By combining foundational engineering coursework with software and hardware prototyping, I am preparing to contribute to NASA’s exploration missions and the broader aerospace industry.
  </p>
 </div>
 
 <div align="center">
-  <h2>Technical Skills</h2>
+  <h2 style="color: #82BA9A;">Technical Skills</h2>
   <ul>
     <li>MATLAB (Engineering 121)</li>
     <li>C++ Programming (Engineering 125)</li>
@@ -22,7 +22,7 @@
 </div>
 
 <div align="center">
-  <h2>Projects and Experiences</h2>
+  <h2 style="color: #82BA9A;">Projects and Experiences</h2>
   <table>
   <tr>
     <td>
@@ -49,14 +49,14 @@
 </div>
 
 <div align="center">
-  <h2>Resume</h2>
+  <h2 style="color: #82BA9A;">Resume</h2>
   <object data="NCAS Resume.pdf" type="application/pdf" width="90%" height="900px">
     <p>Your browser does not support inline PDFs. <a href="resume/Sample_Engineering_Resume.pdf" target="_blank">View the resume here</a>.</p>
   </object>
 </div>
 
 <div align="center">
-  <h2>References</h2>
+  <h2 style="color: #82BA9A;">References</h2>
   <p><sup>1</sup> National Center for ONET Development, "17-2071.00 - Electrical Engineers," ONET OnLine, 2026. [Online]. Available: https://www.onetonline.org/link/summary/17-2071.00
 </p>
 <p><sup>2</sup> National Aeronautics and Space Administration (NASA), "NASA Force," NASA Careers, 2026. [Online]. Available: https://www.nasa.gov/careers/nasaforce/
